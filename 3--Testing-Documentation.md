@@ -7,7 +7,7 @@ The Django Web Framework was used for the development of the Web Application. Dj
 The [table](https://docs.google.com/spreadsheets/d/1VRNMlDvfET3DMSyBxzhx4qwaB9Kp0Hr0huVz47D1X3Q/edit?usp=sharing) and figure below present the summary of the unitests for the 62 components of the Django Web Application. The architecture of a Django Web application is the result of the interaction among multiple sub-applications; therefore, the first column lists the number of components on each Django sub-application. The second column gives an estimate of how much source code is part of each sub-application, and finally, the third column summarizes the code coverage for the components on each sub-application. 
 
 In total, **we achieve a code coverage of more than 95%** for most of the components.
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/web-app-unitest-summary.png" >
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/web-app-unitest-summary.png" >
 
 
 ## 1.2 Mobile App
