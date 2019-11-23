@@ -104,7 +104,7 @@ In this test, we confirm that a doctor who has received authentication credentia
 
 * The doctor sees a dashboard with a list of the patients he/she is monitoring.
 
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-dashboard.png" width="300"> <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/int-t2-dash-meredith.png" width="300">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/int-t2-dashboard.png" width="300"> <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/int-t2-dash-meredith.png" width="300">
 
 * The doctor can see the health records of a specific patient by pressing a button beside the patient's name.
 <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/int-t2-meredith-records.png" width="500">
