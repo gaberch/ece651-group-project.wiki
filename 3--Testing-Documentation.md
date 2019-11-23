@@ -100,14 +100,14 @@ In this test, we confirm that a doctor who has received authentication credentia
 
 ### Postconditions
 * The doctor signs in successfully into the system using his/her username and password.
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-doc-login.png" width="500">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/int-t2-doc-login.png" width="500">
 
 * The doctor sees a dashboard with a list of the patients he/she is monitoring.
 
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-dashboard.png" width="300"> <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-dash-meredith.png" width="300">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-dashboard.png" width="300"> <img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/int-t2-dash-meredith.png" width="300">
 
 * The doctor can see the health records of a specific patient by pressing a button beside the patient's name.
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/int-t2-meredith-records.png" width="500">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/int-t2-meredith-records.png" width="500">
 
 
 # 3 System testing
@@ -135,16 +135,16 @@ Feature | Business importance | Priority | System tested | Correct functionality
 
 The table below shows what the system admin can see when retrieving the complete list of doctors and patients inserted into the system, the first user in the list is the system admin.
 
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/all-users-created.png" >
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/all-users-created.png" >
 
 Additionally, for testing the system admin features, we create four users and then proceed to delete them using the system admin interface and authorization level.
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/fout-test-users-to-delete.png" >
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/fout-test-users-to-delete.png" >
 
 Below we see an example of the system admin deleting a user profile.
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/deleting-one-user.png" width="500">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/deleting-one-user.png" width="500">
 
 And as a final result, we confirm that only the 20 users in the dummy dataset and the system admin remain.
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/WebApp/resulting-21-users.png" >
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/WebApp/resulting-21-users.png" >
 
 
 
