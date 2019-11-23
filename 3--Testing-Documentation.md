@@ -15,14 +15,14 @@ In total, **we achieve a code coverage of more than 95%** for most of the compon
 Right now, as we are mainly focused on androidSDK based communication, UI, and module design and development, we use ***AndroidJunit4*** and Android ***espresso*** framework for automated unit UI testing. While development moves forward in the future we may consider using the ***Mockito*** framework to support more JVM module testing which is not relpy on androidSDK, for example, OCR module.
 
 The figure below summarizes the results of Android unittests coverage for all the components in the MobileApp:
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/overall_coverage.png">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/MobileApp/overall_coverage.png">
 
 The figure below summarizes the result of Android unittests coverage for each component in the MobileApp:
 
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/all-app-summary.png" width="600">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/MobileApp/all-app-summary.png" width="600">
 
 Additionally, we can look at an example of the unitest report for Mobile App below:
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/TestSummaryAll.png">
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/MobileApp/TestSummaryAll.png">
 
 ### Testing Environment Setup 
 #### For JUnit Testing
@@ -87,7 +87,7 @@ In this test, we confirm that a patient who has received authentication credenti
 * Multiple health registries were added by the patient into the system, all linked to his/her profile.
 * The registries are stored as persistent data into the database.
 
-<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/adding-testing-summary-wiki/Softdev-lifecycle/Testing/MobileApp/init-test1-summary.png" >
+<img src="https://github.com/ece651-winter2019/ece651-group-project/blob/master/Softdev-lifecycle/Testing/MobileApp/init-test1-summary.png" >
 
 
 
